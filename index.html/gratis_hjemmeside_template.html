@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Danevirke Udlejning & Event Booking</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+    header { background: #1f2937; color: white; padding: 25px; text-align: center; font-size: 28px; letter-spacing: 1px; }
+    nav { background: #111827; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-size: 16px; }
+    .hero { background: url('https://via.placeholder.com/1400x500') center/cover no-repeat; padding: 150px 20px; text-align: center; color: white; font-size: 36px; font-weight: bold; text-shadow: 0 0 10px black; }
+    .section { max-width: 900px; margin: 40px auto; background: white; padding: 25px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    h2 { margin-top: 0; }
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .gallery img { width: 100%; border-radius: 6px; }
+    .contact-form input, .contact-form textarea { width: 100%; padding: 10px; margin-top: 10px; border: 1px solid #ccc; border-radius: 6px; }
+    .contact-form button { margin-top: 10px; padding: 12px 20px; background: #1f2937; color: white; border: none; border-radius: 6px; cursor: pointer; font-size: 16px; }
+    footer { background: #1f2937; color: white; padding: 20px; text-align: center; margin-top: 50px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    Danevirke Udlejning & Event Booking
+  </header>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#gallery">Galleri</a>
+    <a href="#booking">Booking</a>
+    <a href="#contact">Kontakt</a>
+  </nav>
+
+  <div class="hero">
+    Udlejning · Events · Festlokaler · Udstyr
+  </div>
+
+  <div id="services" class="section">
+    <h2>Vores Services</h2>
+    <p>Hos Danevirke tilbyder vi professionel udlejning og event booking. Uanset om du skal holde fest, arrangement, privat event eller mangler udstyr, så står vi klar.</p>
+    <ul>
+      <li>Udlejning af udstyr</li>
+      <li>Event booking</li>
+      <li>Planlægning og koordinering</li>
+      <li>Festlokaler (hvis relevant)</li>
+    </ul>
+  </div>
+
+  <div id="gallery" class="section">
+    <h2>Galleri</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/400x300" />
+      <img src="https://via.placeholder.com/400x300" />
+      <img src="https://via.placeholder.com/400x300" />
+    </div>
+  </div>
+
+  <div id="booking" class="section">
+    <h2>Booking</h2>
+    <p>Kontakt os for booking af udstyr, lokaler eller events. Vi vender hurtigt tilbage.</p>
+  </div>
+
+  <div id="contact" class="section">
+    <h2>Kontakt os</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Dit navn" required />
+      <input type="email" placeholder="Din email" required />
+      <input type="text" placeholder="Emne" />
+      <textarea rows="5" placeholder="Besked"></textarea>
+      <button type="submit">Send besked</button>
+    </form>
+  </div>
+
+  <footer>
+    © 2025 Danevirke Udlejning & Event Booking — Alle rettigheder forbeholdes
+  </footer>
+</body>
+</html>
